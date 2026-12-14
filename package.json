@@ -24,19 +24,19 @@
     "hoy": "node scripts/hoy.mjs"
   },
   "devDependencies": {
-    "@fontsource/bricolage-grotesque": "5.3.0",
-    "@fontsource/cormorant-garamond": "5.3.0",
-    "@fontsource/dm-sans": "5.3.0",
-    "@fontsource/fraunces": "5.3.0",
-    "@fontsource/inter": "5.3.0",
-    "@fontsource/manrope": "5.3.0",
-    "@fontsource/outfit": "5.3.0",
-    "@fontsource/playfair-display": "5.3.0",
-    "@fontsource/space-grotesk": "5.3.0",
-    "@fontsource/syne": "5.3.0",
-    "@supabase/supabase-js": "2.119.0",
+    "@fontsource/bricolage-grotesque": "5.3.1",
+    "@fontsource/cormorant-garamond": "5.3.1",
+    "@fontsource/dm-sans": "5.3.1",
+    "@fontsource/fraunces": "5.3.1",
+    "@fontsource/inter": "5.3.1",
+    "@fontsource/manrope": "5.3.2",
+    "@fontsource/outfit": "5.3.1",
+    "@fontsource/playfair-display": "5.3.1",
+    "@fontsource/space-grotesk": "5.3.1",
+    "@fontsource/syne": "5.3.1",
+    "@supabase/supabase-js": "2.120.0",
     "gsap": "3.15.1",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "svgo": "4.1.0"
   }
 }
